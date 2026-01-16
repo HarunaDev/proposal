@@ -1,8 +1,11 @@
 import React from 'react'
+import ProjectProposal from '@/components/Proposal'
 
 const Page = () => {
   return (
-    <div>Home</div>
+    <>
+    <ProjectProposal />
+    </>
   )
 }
 
